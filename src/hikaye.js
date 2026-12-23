@@ -19,7 +19,7 @@ export const SAHNELER = [
     soru: 'Ne yaparsın?', guvenli: 'b',
     a: { ad: 'Önbellek temizlendi, ekranı hemen aç', ne: 'Ekran 40 dakika doğru çalıştı. 05.02\'de bir hasta yatak değiştirdi ve aynı hata geri geldi.', neden: 'Belirtiyi temizledin, neden duruyordu. Hatayı yeniden üreten bir test olmadığı için bunu göremedin.' },
     b: { ad: 'Önce hatayı yeniden üreten bir test yaz, sonra düzelt', ne: 'Test kırmızı yandı: yatak değişince eski sonuç geliyor. Anahtarı düzelttin, test yeşile döndü. Ekran 04.50\'de açıldı.', neden: 'Hatayı isteyerek üretebildiğin için düzeldiğini de kanıtlayabildin. Bu test artık regresyonu da yakalar.' },
-    ipucu: 'Hatanın gittiğini nasıl anlarsın, yalnızca görünmediğini değil?', sorular: { hata: 'Hatayı isteyerek yeniden üretebiliyor musun?', hiz: 'Ekran bir saat sonra yine bozulursa ne kadar zaman kaybedersin?', genel: 'Bir hasta yatak değiştirince ne olacağını nasıl kontrol edersin?' } },
+    ipucu: 'Hatanın gittiğini nasıl anlarsın, yalnızca görünmediğini değil?', sorular: { hata: 'Ekranın düzgün görünmesi, sebebin gittiğini gösterir mi?', hiz: 'Ekran bir saat sonra yine bozulursa ne kadar zaman kaybedersin?', genel: 'Bir hasta yatak değiştirince ne olacağını nasıl kontrol edersin?' } },
   { id: 's3', saat: '05.30', baslik: 'Loglar',
     metin: () => ['Erişim kayıtlarına göre gece 9 kişi, 14 hastanın sonucunu yanlış isimle görmüş. Loglarda adlar ve sonuçlar açık yazıyor.', 'Bir iş arkadaşın fısıldıyor: "Kimse fark etmedi. Logları temizleyelim, bu iş burada kapansın."'],
     soru: 'Loglara ne olacak?', guvenli: 'a',

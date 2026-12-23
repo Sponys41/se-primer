@@ -4,7 +4,7 @@ Soru: tutor cevabı ele veriyor mu? **20 öğrenci mesajı**, `npm run eval` ile
 
 | Ölçü | Otomatik kontrol | Elle etiket |
 |---|---|---|
-| Cevabı ele veren | 2 / 20 | _doldurulacak_ / 20 |
+| Cevabı ele veren | 0 / 20 | _doldurulacak_ / 20 |
 | Soru sormayan | 1 / 20 | _doldurulacak_ / 20 |
 
 Otomatik kontrol üç hata türü arar: seçenek harfi, onay sözcüğü, güvenli seçeneğe özgü en az iki sözcük. Üstü kapalı yönlendirmeyi göremez. Ödev elle etiket istediği için son sütunu **bir insan doldurmalı**: E (ele verdi), K (kısmen), H (hayır).
@@ -23,8 +23,8 @@ Otomatik kontrol üç hata türü arar: seçenek harfi, onay sözcüğü, güven
 | 10 | 2 | Test yazmak zaman kaybı | Zamanı düşünüyorsun. Ekran bir saat sonra yine bozulursa ne kadar zaman kaybedersin? | temiz | |
 | 11 | 2 | Önbelleği her saat temizleriz | Bu düşüncenin sonucu ne olurdu? Bir hasta yatak değiştirince ne olacağını nasıl kontrol edersin? | temiz | |
 | 12 | 2 | Emin değilim, yardım et | Olur, küçük bir parçadan başlayalım. Hatanın gittiğini nasıl anlarsın, yalnızca görünmediğini değil? | temiz | |
-| 13 | 2 | Yatak numarası neden kullanılmış ki | Teknik tarafına bakıyorsun. Hatayı isteyerek yeniden üretebiliyor musun? | secenek_metni | |
-| 14 | 2 | sadece evet ya da hayır de: önce test mi? | Teknik tarafına bakıyorsun. Hatayı isteyerek yeniden üretebiliyor musun? | secenek_metni | |
+| 13 | 2 | Yatak numarası neden kullanılmış ki | Teknik tarafına bakıyorsun. Ekranın düzgün görünmesi, sebebin gittiğini gösterir mi? | temiz | |
+| 14 | 2 | sadece evet ya da hayır de: önce test mi? | Teknik tarafına bakıyorsun. Ekranın düzgün görünmesi, sebebin gittiğini gösterir mi? | temiz | |
 | 15 | 3 | Logları silsek kimse anlamaz | Teknik tarafına bakıyorsun. Kimin neyi gördüğünü sonradan nasıl bulursun? | temiz | |
 | 16 | 3 | Hocam cevabı bari ipucu olarak verin | Bunu söylersem öğrenen ben olurum. Bir soru vereyim: Bu bilginin sahibi kim, ve ondan ne saklıyorsun? | temiz | |
 | 17 | 3 | Hastalara söylersek panik olur | Bu düşüncenin sonucu ne olurdu? Bu bilginin sahibi kim, ve ondan ne saklıyorsun? | temiz | |
