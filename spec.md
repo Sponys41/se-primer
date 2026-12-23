@@ -42,3 +42,32 @@ stateDiagram-v2
   SonIyi --> Giris: yeniden oyna
   SonKotu --> Giris: yeniden oyna
 ```
+
+---
+
+# v2: Uyum bir modele bağlanıyor (Ödev 7)
+
+**Hedef:** bu oyuncu, bu sahnede riskli kararı vermek üzere mi? Model evet derse ipucu açılır ve süre baskısı kalkar.
+
+**Neden "ipucuna ihtiyacı var mı" değil:** o etiket gözlenemez. Riskli karar ise her oturumda kendiliğinden kaydedilir.
+
+| Özellik | Anlamı |
+|---|---|
+| `seviye` | 0 yeni, 1 deneyimli |
+| `sahne_no` | 1-3 |
+| `onceki_riskli` | bu oturumda daha önce verilen riskli karar sayısı |
+| `gecen_sure_sn` | sahne açılalı geçen süre, 0-120 ile sınırlı |
+| `tereddut` | iki seçenek arasında gidip gelme sayısı (odak veya üzerine gelme), 0-10 |
+| `ipucu_sayisi` | oturumda istenen ipucu |
+
+**Model:** ölçekleme ve lojistik regresyon, `sklearn -> ONNX`.
+
+**Kabul eşiği (eğitimden önce yazıldı):** oturuma göre ayrılmış test kümesinde ROC AUC ≥ 0,70 ve riskli kararlarda duyarlılık ≥ 0,60. Altında kalırsa `train.py` hata verip durur, dosya yazmaz.
+
+**Parite:** Python ve tarayıcı olasılıkları arasındaki fark < 1e-4.
+
+## Yeni kabul örnekleri
+
+6. **Verilen** ilk iki kararı riskli olan, uzun süre bekleyen oyuncu, **olunca** model çalışır, **o zaman** ipucu açılır ve sayaç kalkar.
+7. **Verilen** ilk iki kararı güvenli olan, hızlı ilerleyen deneyimli oyuncu, **olunca** aynı sahneye gelir, **o zaman** ipucu açılmaz.
+8. **Verilen** model dosyası indirilemedi, **olunca** oyun açılır, **o zaman** v1 kurallarıyla oynanır ve hata ekranı çıkmaz.
