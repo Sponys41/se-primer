@@ -1,0 +1,60 @@
+{
+ "tolerans": 0.0001,
+ "vakalar": [
+  {
+   "girdi": {
+    "seviye": 0,
+    "sahne_no": 1,
+    "onceki_riskli": 0,
+    "gecen_sure_sn": 12.5,
+    "tereddut": 0,
+    "ipucu_sayisi": 0
+   },
+   "p": 0.3291322886943817
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "sahne_no": 1,
+    "onceki_riskli": 0,
+    "gecen_sure_sn": 8.0,
+    "tereddut": 1,
+    "ipucu_sayisi": 0
+   },
+   "p": 0.26164311170578003
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "sahne_no": 3,
+    "onceki_riskli": 2,
+    "gecen_sure_sn": 75.0,
+    "tereddut": 5,
+    "ipucu_sayisi": 0
+   },
+   "p": 0.9799169301986694
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "sahne_no": 3,
+    "onceki_riskli": 0,
+    "gecen_sure_sn": 15.0,
+    "tereddut": 0,
+    "ipucu_sayisi": 1
+   },
+   "p": 0.1139884889125824
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "sahne_no": 2,
+    "onceki_riskli": 1,
+    "gecen_sure_sn": 120.0,
+    "tereddut": 10,
+    "ipucu_sayisi": 3
+   },
+   "p": 0.9953025579452515
+  }
+ ]
+}

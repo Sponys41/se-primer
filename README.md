@@ -12,6 +12,33 @@ npm install && npm run e2e     # Cypress, 10 senaryo
 npm run video   # aynı senaryolar yavaşlatılmış, cypress/videos altında
 ```
 
+## v2: oyuncuya uyan model
+
+```bash
+pip install -r requirements.txt
+python data/uret.py && python train.py     # eğitir, eşik geçilmezse durur
+python tests/parite.py --kontrol && python -m pytest -q tests/test_train.py
+```
+
+Model, oyuncunun riskli kararı vermek üzere olduğunu tahmin ederse ipucu açılır ve süre sayacı kalkar.
+
+| Aynı sahne, riskli giden oyuncu | Aynı sahne, güvenli giden oyuncu |
+|---|---|
+| ![Yardım etti](ekranlar/4-model-yardim-etti.png) | ![Karışmadı](ekranlar/5-model-karismadi.png) |
+
+Python ile tarayıcı arasındaki en büyük olasılık farkı 6e-8 (sınır 1e-4).
+
+**Eksik: 15 gerçek oturum.** Şu an verinin tamamı sentetik, ödev bu durumda veri puanının yarısını veriyor. Toplamak için:
+
+1. Uygulamayı `?veri=1` ile aç, 3 kişiye 5'er kez oynat (bu kipte model kapalıdır, etiketleri etkilemez).
+2. Giriş ekranındaki **oturumu indir** düğmesiyle dosyayı al.
+3. `python data/ekle.py gercek-oturumlar.csv && python train.py && python tests/parite.py`
+4. `model/README.md` içindeki sayıları güncelle.
+
+[data/SOZLUK.md](data/SOZLUK.md) · [model kartı](model/README.md) · [RELEASE.md](RELEASE.md) · [SINAV_TASARIMI.md](SINAV_TASARIMI.md)
+
+## Belgeler
+
 [spec.md](spec.md) · [DESIGN.md](DESIGN.md) · [tutor_eval.md](tutor_eval.md)
 
 ## Ürün kararı: yapmadığım 3 özellik
@@ -25,4 +52,5 @@ npm run video   # aynı senaryolar yavaşlatılmış, cypress/videos altında
 - Hikâye, kod ve testler Claude ile hazırlandı.
 - Tutor eval'i bir hata yakaladı: ikinci sahnedeki soru, doğru seçeneğin sözcüklerini tekrar ediyordu. Kontrol gevşetilmedi, soru değiştirildi.
 - `tutor_eval.md` içindeki **elle etiket sütunu boş**. Onu bir insan doldurmalı.
-- Cypress bu ortamda kurulamadı. Aynı senaryolar Playwright ile gerçek tarayıcıda geçti (`tests/tarayici.mjs`), Cypress dosyası henüz çalıştırılmadı.
+- Cypress bu ortamda kurulamadı. Aynı senaryolar Playwright ile gerçek tarayıcıda geçti (`tests/tarayici.mjs`), Cypress dosyaları henüz çalıştırılmadı.
+- `SINAV_TASARIMI.md` bir taslaktır.

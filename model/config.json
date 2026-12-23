@@ -1,0 +1,34 @@
+{
+ "surum": "2.0",
+ "ozellikler": [
+  "seviye",
+  "sahne_no",
+  "onceki_riskli",
+  "gecen_sure_sn",
+  "tereddut",
+  "ipucu_sayisi"
+ ],
+ "siniflar": [
+  "guvenli",
+  "riskli"
+ ],
+ "girdi": "X",
+ "cikti": "probabilities",
+ "karar_esigi": 0.4,
+ "kabul_esigi": {
+  "auc": 0.7,
+  "duyarlilik": 0.6
+ },
+ "metrikler": {
+  "auc": 0.7149422431996026,
+  "duyarlilik": 0.7469879518072289,
+  "kesinlik": 0.6019417475728155,
+  "test_satir": 180,
+  "test_riskli_oran": 0.46111111111111114
+ },
+ "onnx_fark": 1.1920928955078125e-07,
+ "oturum": {
+  "gercek": 0,
+  "sentetik": 240
+ }
+}
