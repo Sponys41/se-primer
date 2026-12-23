@@ -1,0 +1,14 @@
+@font-face{font-family:Literata;src:url(literata-latin-wght-normal.woff2);font-weight:200 900}
+@font-face{font-family:Literata;src:url(literata-latin-ext-wght-normal.woff2);font-weight:200 900;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA}
+:root{--zemin:#cfdedd;--sayfa:#f4f8f7;--murekkep:#12302f;--soluk:#4a6462;--cizgi:#b4c8c6;--alarm:#c8321f;--iyi:#17694a}
+*{box-sizing:border-box}body{margin:0;background:var(--zemin);color:var(--murekkep);font:18px/1.6 Literata,Georgia,serif}
+main{background:var(--sayfa);max-width:620px;min-height:100vh;margin:auto;padding:28px 24px 48px;outline:0}
+h1{font-size:1.75rem;line-height:1.15;font-weight:720;margin:0;letter-spacing:-.01em}main.giris h1,main.son h1{font-size:clamp(2.4rem,11vw,3.6rem);line-height:1;text-wrap:balance}h2{font-size:1.12rem;margin:26px 0 8px}p{margin:0 0 14px}
+.giris{font-size:1.15rem;margin-top:16px}.k{color:var(--soluk);font-size:.92rem;margin:0}
+header{display:flex;gap:16px;align-items:center;margin-bottom:22px;padding-bottom:16px;border-bottom:2px solid var(--murekkep)}.saat{font-size:2.1rem;font-weight:800;color:var(--alarm);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+fieldset{border:0;padding:0;margin:26px 0 0}legend{font-weight:700;margin-bottom:8px}.sec{display:flex;gap:12px;align-items:center;min-height:48px;border-bottom:1px solid var(--cizgi);cursor:pointer}.sec input{width:20px;height:20px;accent-color:var(--murekkep)}
+button{font:inherit;cursor:pointer;color:inherit}.ana{width:100%;margin-top:28px;min-height:54px;border:0;border-radius:8px;background:var(--murekkep);color:#fff;font-weight:700}.ana:hover{background:#1f4a48}.ana:disabled{opacity:.4;cursor:not-allowed}
+.karar{display:block;width:100%;text-align:left;margin-bottom:10px;padding:15px 16px;border:2px solid var(--murekkep);border-radius:8px;background:#fff;font-weight:600;line-height:1.35}.karar:hover{background:#dcebe9}.hafif{border:0;background:none;text-decoration:underline;text-underline-offset:4px;padding:10px 0;min-height:44px}
+.ipucu,.secilen{background:#fff3c9;padding:12px 14px;border-radius:8px}.secilen{background:#dfeae9}.sure{color:var(--alarm);font-weight:700;font-variant-numeric:tabular-nums}
+.tutor{margin-top:28px;padding-top:4px;border-top:1px solid var(--cizgi)}#sohbet p{padding:10px 13px;border-radius:8px;margin:10px 0 0;overflow-wrap:anywhere}.ben{background:#dfeae9;margin-left:40px!important}.o{background:#fff;border:1px solid var(--cizgi);margin-right:24px!important}form label{display:block;font-weight:600;margin:14px 0 4px}form div{display:flex;gap:8px}input#mesaj{flex:1;min-width:0;font:inherit;padding:10px 12px;border:2px solid var(--soluk);border-radius:8px}form button{border:2px solid var(--murekkep);background:none;border-radius:8px;padding:0 16px;font-weight:600}
+.dokum{padding-left:22px}.dokum li{margin-bottom:12px}.iyi b{color:var(--iyi)}.risk b{color:var(--alarm)}:focus-visible{outline:3px solid #e39a00;outline-offset:2px}
