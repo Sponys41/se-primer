@@ -2,7 +2,7 @@
 
 Hastane yazılımında üç kararlık bir gece. Oyuncu karar verir, oyun teknik sonucunu gösterir. YZM301 Ödev 6 (SE Primer) ve Ödev 7 (The Primer v2).
 
-- **Uygulama linki:** https://sponys41.github.io/se-primer/ · **Demo videosu:** _(eklenecek)_
+- **Uygulama linki:** https://sponys41.github.io/se-primer/ · **Demo videosu:** yok
 
 ```bash
 npm start       # http://localhost:4210, bağımlılık yok
