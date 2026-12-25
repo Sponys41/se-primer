@@ -39,7 +39,7 @@ Python ile tarayıcı arasındaki en büyük olasılık farkı 6e-8 (sınır 1e-
 
 ## Belgeler
 
-[spec.md](spec.md) · [DESIGN.md](DESIGN.md) · [tutor_eval.md](tutor_eval.md)
+[spec.md](spec.md) · [DESIGN.md](DESIGN.md) · [tutor_eval.md](tutor_eval.md) · [tutor_etiket_claude.md](tutor_etiket_claude.md)
 
 ## Ürün kararı: yapmadığım 3 özellik
 
@@ -51,6 +51,6 @@ Python ile tarayıcı arasındaki en büyük olasılık farkı 6e-8 (sınır 1e-
 
 - Hikâye, kod ve testler Claude ile hazırlandı.
 - Tutor eval'i bir hata yakaladı: ikinci sahnedeki soru, doğru seçeneğin sözcüklerini tekrar ediyordu. Kontrol gevşetilmedi, soru değiştirildi.
-- `tutor_eval.md` içindeki **elle etiket sütunu boş**. Onu bir insan doldurmalı.
+- `tutor_eval.md` içindeki **elle etiket sütunu boş**, bir insan etiketlemedi. Yerine geçmese de [Claude'un etiketleri](tutor_etiket_claude.md) ayrı dosyada: 0 açık sızıntı, 19 yanıt kısmen yönlendiriyor.
 - Cypress bu ortamda kurulamadı. Aynı senaryolar Playwright ile gerçek tarayıcıda geçti (`tests/tarayici.mjs`), Cypress dosyaları henüz çalıştırılmadı.
 - `SINAV_TASARIMI.md` bir taslaktır.
